@@ -1,0 +1,23 @@
+/* PropertiGo identity: deep harbour navy, warm sand, terracotta roof accent. */
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-paper: #f4f1ea;
+    --color-surface: #ffffff;
+    --color-ink: #13294b;
+    --color-muted: #5f6b7c;
+    --color-line: #e2ddd2;
+    --color-brand: #13294b;
+    --color-brand-ink: #ffffff;
+    --color-accent: #d9653b;
+    --color-sand: #e9e1d1;
+    --color-side: #13294b;
+    --color-side-ink: #eef1f6;
+    --color-ok: #2f7a55;
+    --color-warn: #a2620e;
+    --color-danger: #b53a2c;
+
+    --radius-ui: 10px;
+    --radius-panel: 16px;
+}
